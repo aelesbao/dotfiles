@@ -1,0 +1,7 @@
+{
+  "app.message.copy": [
+    "ctrl+x",
+    "alt+y"
+  ],
+  "tui.editor.yankPop": []
+}

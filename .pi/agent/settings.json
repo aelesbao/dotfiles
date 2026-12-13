@@ -1,8 +1,10 @@
 {
-  "lastChangelogVersion": "1.4.0",
+  "lastChangelogVersion": "1.10.0",
+  "deviceId": "ede69aae-d97c-4db1-9bb1-f28ddbd8e09d",
+  "enableInstallTelemetry": false,
   "theme": "dark",
   "defaultProvider": "openai",
-  "defaultModel": "gpt-6.1-sol",
+  "defaultModel": "gpt-6.2-sol",
   "terminal": {
     "showTerminalProgress": true
   },
@@ -40,7 +42,11 @@
     "npm:pi-goal-x",
     "npm:@wierdbytes/pi-statusline"
   ],
-  "deviceId": "ede69aae-d97c-4db1-9bb1-f28ddbd8e09d",
-  "enableInstallTelemetry": false,
-  "doubleEscapeAction": "tree"
+  "doubleEscapeAction": "tree",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.6.1",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:@wierdbytes/pi-statusline\",\"scope\":\"user\"}": "0.12.2"
+  }
 }

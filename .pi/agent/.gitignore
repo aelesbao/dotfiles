@@ -1,0 +1,15 @@
+auth.json
+bin
+install/current-version
+install/managed-install.json
+install/releases
+events.json
+mcp-auth.json
+mcp-onboarding.json
+missions
+models-store.json
+pi-subagents/last-seen-version.json
+sessions
+trust.json
+web-search-cache
+
